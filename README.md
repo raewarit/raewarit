@@ -1,16 +1,27 @@
-## Hi there 👋
+# Rachel Warford
 
-<!--
-**raewarit/raewarit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a U.S. Marine Corps technical operations and maintenance leader. My work centers on equipment readiness, maintenance management, team leadership, and improving the systems people use to make decisions.
 
-Here are some ideas to get you started:
+I use this profile to document practical projects that connect operations, engineering, data, and process improvement.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas I work in
+
+- Electronics maintenance and technical operations
+- Asset accountability and preventive maintenance
+- Operational dashboards and KPI reporting
+- Data analysis and process improvement
+- Project execution and team development
+
+## Featured project
+
+### [Maintenance Management Dashboard](https://github.com/raewarit/maintenance-management-dashboard)
+
+An Excel-based system for tracking assets, preventive maintenance, work orders, costs, downtime, and operational KPIs. The public version uses fictional data so it can be reviewed without exposing operational information.
+
+## What I'm building
+
+I'm continuing to build projects that turn operational problems into clear systems, useful data, and measurable outcomes. My current study areas include electrical and computer engineering, cybersecurity, and data analytics.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/rachelwarford/)
